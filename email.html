@@ -1,0 +1,59 @@
+<!-- Galaxy Notepad Gift Delivery Form (FormSubmit version) -->
+<form action="https://formsubmit.co/ashleydavis121@outlook.com" method="POST" style="max-width:600px;margin:0 auto;padding:18px;border-radius:8px;background:#0b1220;color:#fff;font-family:Arial;">
+  <h2 style="color:#7fe7ff;margin-bottom:6px;">Thank you! Enter delivery details</h2>
+  <p style="margin-top:0;margin-bottom:12px;color:#cfeefc;">
+    I will send you a free gift. Please enter your name and address below. We'll only use this for shipping.
+  </p>
+
+  <label style="display:block;margin-bottom:8px;">
+    Full name<br>
+    <input name="fullname" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="Jane Smith">
+  </label>
+
+  <label style="display:block;margin-bottom:8px;">
+    Address line 1<br>
+    <input name="addr1" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="House number and street">
+  </label>
+
+  <label style="display:block;margin-bottom:8px;">
+    Address line 2 (optional)<br>
+    <input name="addr2" style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="Apartment, suite, etc.">
+  </label>
+
+  <label style="display:block;margin-bottom:8px;">
+    Town / City<br>
+    <input name="city" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="London">
+  </label>
+
+  <label style="display:block;margin-bottom:8px;">
+    Postcode / ZIP<br>
+    <input name="postcode" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="SW1A 1AA">
+  </label>
+
+  <label style="display:block;margin-bottom:8px;">
+    Phone number (optional - used by courier to contact you)<br>
+    <input name="phone" style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="+44 7700 900000">
+  </label>
+
+  <label style="display:block;margin-bottom:12px;">
+    Email (we'll send tracking info here)<br>
+    <input name="email" type="email" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #223;" placeholder="name@example.com">
+  </label>
+
+  <label style="display:block;margin-bottom:12px;font-size:13px;">
+    <input type="checkbox" name="consent" required> I consent to Galaxy Notepad storing my name, address, phone, and email for the purpose of shipping my gift. I understand data will be used only for delivery and will be deleted after shipping.
+  </label>
+
+  <!-- Optional: redirect to thank-you page after submit -->
+  <input type="hidden" name="_next" value="https://yourwebsite.com/thankyou.html">
+  <!-- Optional: disable captcha for smoother experience -->
+  <input type="hidden" name="_captcha" value="false">
+
+  <button type="submit" style="background:#00e6d3;color:#002; padding:10px 14px;border-radius:8px;border:none;font-weight:bold;cursor:pointer;">
+    Submit delivery details
+  </button>
+
+  <p style="margin-top:10px;font-size:12px;color:#bfe9f1;">
+    Note: We will not share your data with third parties except the courier for delivery, and we will delete your address after shipment.
+  </p>
+</form>
